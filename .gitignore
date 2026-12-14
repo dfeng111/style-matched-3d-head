@@ -1,0 +1,20 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+outputs/
+# data/ is ignored except the small bundled benchmark inputs (five portraits + their mark files)
+data/*
+!data/anime_benchmark/
+runs/
+*.pth
+*.pt
+*.ckpt
+*.safetensors
+*.onnx
+*.glb
+*.fbx
+*.obj
+*.npz
+.DS_Store
+Thumbs.db

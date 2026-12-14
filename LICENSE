@@ -1,0 +1,35 @@
+MIT License
+
+Copyright (c) 2026 Dichen Feng
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+-------------------------------------------------------------------------------
+Third-Party Notices
+-------------------------------------------------------------------------------
+1. module1_perception/anime_face_seg.py vendors the UNet network definition
+   from siyeong0/Anime-Face-Segmentation (MIT License):
+   https://github.com/siyeong0/Anime-Face-Segmentation
+2. module1_perception/m1_landmarks.py invokes hysts/anime-face-detector
+   (MIT License): https://github.com/hysts/anime-face-detector
+3. module1_perception/m1_parse19.py imports BiSeNet from
+   zllrunning/face-parsing.PyTorch (MIT License):
+   https://github.com/zllrunning/face-parsing.PyTorch
+4. VRoid Studio base meshes and VRM 1.0 specifications are used under their
+   respective CC0 / open specification terms (https://vrm.dev/en/).

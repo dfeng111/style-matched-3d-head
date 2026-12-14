@@ -1,0 +1,35 @@
+# Core numerical, vision, geometry, and ML dependencies
+numpy>=1.24
+scipy>=1.11
+pillow>=10.0
+opencv-python>=4.8
+torch>=2.1
+torchvision>=0.16
+trimesh>=4.0
+matplotlib>=3.7
+scikit-image>=0.22
+xatlas>=0.0.9
+onnxruntime>=1.17
+huggingface-hub>=0.23
+dghs-imgutils>=0.11
+
+# Monocular normal baseline (Module 2 Marigold ablation, m1_normals.py)
+diffusers>=0.28
+transformers>=4.40
+accelerate>=0.30
+
+# ---------------------------------------------------------------------------
+# Optional / separate-environment dependencies (install as needed):
+# ---------------------------------------------------------------------------
+# Differentiable rasterizer for Stage-4 vertex refinement & VRoid rendering (CUDA):
+#   nvdiffrast  -> https://github.com/NVlabs/nvdiffrast
+#
+# 28-point anime facial landmark detector (Module 1, m1_landmarks.py, Python >= 3.12):
+#   anime-face-detector>=0.1.0  -> https://github.com/hysts/anime-face-detector
+#
+# 19-class BiSeNet parser model code (Module 1, m1_parse19.py):
+#   Clone https://github.com/zllrunning/face-parsing.PyTorch into third_party/face_parsing_pytorch
+#
+# Fair image-to-3D baseline runners (evaluation/m2_candidates.py, run_bald_baselines.py):
+#   hy3dgen     -> https://github.com/Tencent/Hunyuan3D-2
+#   triposg     -> https://github.com/VAST-AI-Research/TripoSG
